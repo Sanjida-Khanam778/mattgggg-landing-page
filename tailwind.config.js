@@ -10,7 +10,7 @@ export default {
         primary: "#424242",
         secondary: "#0061BF",
         dark: "#6E6E6E",
-        light: "#C5E7FF",
+        light: "#E3E3E3",
       },
     },
   },
