@@ -4,6 +4,7 @@ import Banner from '../../Components/Banner/Banner'
 import Intro from '../../Components/Intro/Intro'
 import Banner2 from '../../Components/Banner/Banner2'
 import Class from '../../Components/Class/Class'
+import Descriptions from '../../Components/Descriptions/Descriptions'
 
 export default function Home() {
   return (
@@ -13,6 +14,7 @@ export default function Home() {
         <Intro />
         <Banner2 />
         <Class />
+        <Descriptions />
     </div>
   )
 }
