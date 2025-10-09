@@ -1,9 +1,9 @@
 import React from 'react'
-import banner2 from "../../assets/images/Website/banner2.jpg"
+import banner4 from "../../assets/images/Website/banner4.jpg"
 export default function Banner4() {
   return (
     <div>
-        <img src={banner2} className='' alt="" />
+        <img src={banner4} className='' alt="" />
     </div>
   )
 }
