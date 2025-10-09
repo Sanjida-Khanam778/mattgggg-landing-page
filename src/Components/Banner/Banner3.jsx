@@ -1,0 +1,19 @@
+import React from "react";
+import banner3 from "../../assets/images/Website/banner3.jpg";
+import Gen3white from "../../assets/images/Website/Gen3-white.png";
+import WatchVideo from "../../assets/images/Website/WatchVideo.png";
+
+export default function Banner3() {
+  return (
+    <div className="relative">
+      <img src={banner3} alt="" className="w-full" />
+      <div className="absolute top-1/2 w-10/12 mx-auto -translate-y-1/2">
+        <h1 className="text-2xl font-bold mb-8 text-right text-primary">
+          Introducing CopterPack
+        </h1>
+        <img className="ml-auto h-12 mb-6" src={Gen3white} alt="" />
+        <img className="ml-auto h-20 cursor-pointer" src={WatchVideo} alt="" />
+      </div>
+    </div>
+  );
+}
