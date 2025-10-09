@@ -9,6 +9,7 @@ import Technology from '../../Components/Technology/Technology'
 import Banner3 from '../../Components/Banner/Banner3'
 import Experience from '../../Components/Experience/Experience'
 import Banner4 from '../../Components/Banner/Banner4'
+import Footer from '../../Components/Footer/Footer'
 
 export default function Home() {
   return (
@@ -23,6 +24,7 @@ export default function Home() {
         <Banner3 />
         <Experience />
         <Banner4 />
+        <Footer />
     </div>
   )
 }

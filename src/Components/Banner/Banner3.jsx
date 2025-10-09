@@ -8,11 +8,11 @@ export default function Banner3() {
     <div className="relative">
       <img src={banner3} alt="" className="w-full" />
       <div className="absolute top-1/2 w-10/12 mx-auto -translate-y-1/2">
-        <h1 className="text-2xl font-bold mb-8 text-right text-primary">
+        <h1 className="text-xl md:text-2xl font-bold mb-4 md:mb-8 text-right text-primary">
           Introducing CopterPack
         </h1>
-        <img className="ml-auto h-12 mb-6" src={Gen3white} alt="" />
-        <img className="ml-auto h-20 cursor-pointer" src={WatchVideo} alt="" />
+        <img className="ml-auto h-6 md:h-12 mb-6" src={Gen3white} alt="" />
+        <img className="ml-auto h-10 md:h-20 cursor-pointer" src={WatchVideo} alt="" />
       </div>
     </div>
   );
