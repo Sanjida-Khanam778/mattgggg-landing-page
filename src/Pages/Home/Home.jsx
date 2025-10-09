@@ -2,6 +2,7 @@ import React from 'react'
 import Navbar from '../../Components/Navbar/Navbar'
 import Banner from '../../Components/Banner/Banner'
 import Intro from '../../Components/Intro/Intro'
+import Banner2 from '../../Components/Banner/Banner2'
 
 export default function Home() {
   return (
@@ -9,6 +10,7 @@ export default function Home() {
         <Navbar />
         <Banner />
         <Intro />
+        <Banner2 />
     </div>
   )
 }
