@@ -1,14 +1,14 @@
-import React, { useState } from 'react';
-import { Menu, X } from 'lucide-react';
-import logo from '../../assets/images/Website/logo.png';
+import React, { useState } from "react";
+import { Menu, X } from "lucide-react";
+import logo from "../../assets/images/Website/logo.png";
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   const navItems = [
-    { name: 'ABOUT', href: '#about' },
-    { name: 'SPECIFICATIONS', href: '#specifications' },
-    { name: 'VIDEO', href: '#video' },
-    { name: 'CONTACT', href: '#contact' }
+    { name: "ABOUT", href: "#about" },
+    { name: "SPECIFICATIONS", href: "#specifications" },
+    { name: "VIDEO", href: "#video" },
+    { name: "CONTACT", href: "#contact" },
   ];
 
   return (
@@ -17,7 +17,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <img src={logo} className='h-10 sm:h-12' alt="" />
+            <img src={logo} className="h-10 sm:h-12" alt="" />
           </div>
 
           {/* Desktop Navigation */}
@@ -29,7 +29,10 @@ export default function Navbar() {
                   href={item.href}
                   onClick={(e) => {
                     // Prevent default jump and perform smooth, slightly slower scroll
-                    const targetId = item.href && item.href.startsWith('#') ? item.href.slice(1) : null;
+                    const targetId =
+                      item.href && item.href.startsWith("#")
+                        ? item.href.slice(1)
+                        : null;
                     if (targetId) {
                       e.preventDefault();
                       setIsOpen(false);
@@ -38,8 +41,11 @@ export default function Navbar() {
                         // Use native smooth scroll if available
                         try {
                           const yOffset = -56; // adjust if you have a fixed header (pixels)
-                          const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
-                          window.scrollTo({ top: y, behavior: 'smooth' });
+                          const y =
+                            el.getBoundingClientRect().top +
+                            window.pageYOffset +
+                            yOffset;
+                          window.scrollTo({ top: y, behavior: "smooth" });
                         } catch (err) {
                           // Fallback: instant scroll if something goes wrong
                           el.scrollIntoView(true);
@@ -76,15 +82,21 @@ export default function Navbar() {
                 key={item.name}
                 href={item.href}
                 onClick={(e) => {
-                  const targetId = item.href && item.href.startsWith('#') ? item.href.slice(1) : null;
+                  const targetId =
+                    item.href && item.href.startsWith("#")
+                      ? item.href.slice(1)
+                      : null;
                   if (targetId) {
                     e.preventDefault();
                     setIsOpen(false);
                     const el = document.getElementById(targetId);
                     if (el) {
                       const yOffset = -56;
-                      const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
-                      window.scrollTo({ top: y, behavior: 'smooth' });
+                      const y =
+                        el.getBoundingClientRect().top +
+                        window.pageYOffset +
+                        yOffset;
+                      window.scrollTo({ top: y, behavior: "smooth" });
                     }
                   } else {
                     setIsOpen(false);
