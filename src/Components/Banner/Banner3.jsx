@@ -12,7 +12,17 @@ export default function Banner3() {
           Introducing CopterPack
         </h1>
         <img className="ml-auto h-6 md:h-12 mb-6" src={Gen3white} alt="" />
-        <img className="ml-auto h-10 md:h-20 cursor-pointer" src={WatchVideo} alt="" />
+        <a
+          href="https://www.youtube.com/@CopterPack"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            className="ml-auto h-10 md:h-20 cursor-pointer"
+            src={WatchVideo}
+            alt=""
+          />
+        </a>
       </div>
     </div>
   );
