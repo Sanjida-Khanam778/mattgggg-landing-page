@@ -2,7 +2,7 @@ import React from "react";
 import JetPack from "../../assets/images/Icons/JetPack.png";
 import Person from "../../assets/images/Icons/Person.png";
 import Seatbelt from "../../assets/images/Icons/Seatbelt.png";
-import Headset from "../../assets/images/Icons/HeadSet.png";
+import headSet from "../../assets/images/Icons/headSet.png";
 export default function Experience() {
   return (
     <div className="bg-[#E3E3E3]">
@@ -42,7 +42,7 @@ export default function Experience() {
             </div>
           </div>
           <div className="space-y-3">
-            <img src={Headset} className="w-[68px]" alt="" />
+            <img src={headSet} className="w-[68px]" alt="" />
             <div className="space-y-3">
               <h1 className="text-lg md:text-xl">Communications</h1>
               <p className="text-sm md:text-base">
