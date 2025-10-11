@@ -27,6 +27,26 @@ export default function Navbar() {
                 <a
                   key={item.name}
                   href={item.href}
+                  onClick={(e) => {
+                    // Prevent default jump and perform smooth, slightly slower scroll
+                    const targetId = item.href && item.href.startsWith('#') ? item.href.slice(1) : null;
+                    if (targetId) {
+                      e.preventDefault();
+                      setIsOpen(false);
+                      const el = document.getElementById(targetId);
+                      if (el) {
+                        // Use native smooth scroll if available
+                        try {
+                          const yOffset = -56; // adjust if you have a fixed header (pixels)
+                          const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
+                          window.scrollTo({ top: y, behavior: 'smooth' });
+                        } catch (err) {
+                          // Fallback: instant scroll if something goes wrong
+                          el.scrollIntoView(true);
+                        }
+                      }
+                    }
+                  }}
                   className=" text-white px-6 py-2 text-sm hover:rounded-full hover:bg-[#252525] transition-colors duration-200"
                 >
                   {item.name}
@@ -55,8 +75,22 @@ export default function Navbar() {
               <a
                 key={item.name}
                 href={item.href}
+                onClick={(e) => {
+                  const targetId = item.href && item.href.startsWith('#') ? item.href.slice(1) : null;
+                  if (targetId) {
+                    e.preventDefault();
+                    setIsOpen(false);
+                    const el = document.getElementById(targetId);
+                    if (el) {
+                      const yOffset = -56;
+                      const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
+                      window.scrollTo({ top: y, behavior: 'smooth' });
+                    }
+                  } else {
+                    setIsOpen(false);
+                  }
+                }}
                 className="bg-[#141414] text-white block px-4 py-3 text-sm font-medium hover:bg-[#252525] transition-colors duration-200"
-                onClick={() => setIsOpen(false)}
               >
                 {item.name}
               </a>
