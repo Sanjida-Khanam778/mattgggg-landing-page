@@ -7,8 +7,8 @@ export default function Experience() {
   return (
    <div className="bg-[#E3E3E3]">
      <div className="text-[#202020] py-24 w-10/12 mx-auto">
-      <h1 className="text-4xl font-bold text-center">The Ultimate Flight Experience</h1>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mt-28 mb-10">
+      <h1 className="text-2xl md:text-4xl font-bold text-center">The Ultimate Flight Experience</h1>
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-12 mt-10 md:mt-16 lg:mt-28 mb-10">
         <div className="space-y-3">
           <img src={JetPack} className="w-[56px]" alt="" />
           <div className="space-y-3">

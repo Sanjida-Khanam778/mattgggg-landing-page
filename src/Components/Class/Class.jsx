@@ -17,7 +17,7 @@ export default function Class() {
           <h1 className="font-semibold text-2xl md:text-4xl mb-4 md:mb-16 md:mt-4">
             A Class of Its Own
           </h1>
-          <p>
+          <p className="text-sm md:text-base">
             The CopterPack Jetpack stands alone in the personal aviation market.
             Unlike traditional helicopters or cumbersome aircraft, it's a
             compact, wearable system that offers true vertical takeoff and
@@ -26,7 +26,7 @@ export default function Class() {
           </p>
         </div>
       </div>
-      <div className="mt-10 md:mt-16 lg:mt-32 grid md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-16 text-light justify-between text-xs lg:text-sm">
+      <div className="mt-10 md:mt-16 lg:mt-32 grid md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-16 text-light justify-between text-xs lg:text-sm">
         <div className="flex gap-4 items-center">
           <img className="h-9" src={joystick} alt="" />
           <p>
