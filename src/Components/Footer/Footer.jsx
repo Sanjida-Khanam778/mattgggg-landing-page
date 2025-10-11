@@ -5,7 +5,7 @@ import X from "../../assets/images/Website/X.png";
 import Email from "../../assets/images/Website/Email.png";
 export default function Footer() {
   return (
-    <div className="text-light w-10/12 mx-auto text-sm md:text-base">
+    <div id="contact" className="text-light w-10/12 mx-auto text-sm md:text-base">
       <div className="py-28 space-y-6">
         <img className="h-8" src={youtube} alt="" />
         <p>www.youtube.com/@CopterPack</p>

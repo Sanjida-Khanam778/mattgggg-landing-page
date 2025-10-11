@@ -5,7 +5,7 @@ import WatchVideo from "../../assets/images/Website/WatchVideo.png";
 
 export default function Banner3() {
   return (
-    <div className="relative">
+    <div id="video" className="relative">
       <img src={banner3} alt="" className="w-full" />
       <div className="absolute top-1/2 w-10/12 mx-auto -translate-y-1/2">
         <h1 className="text-xl md:text-2xl font-bold mb-4 md:mb-8 text-right text-primary">

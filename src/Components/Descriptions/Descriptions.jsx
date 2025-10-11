@@ -3,7 +3,7 @@ import still from "../../assets/images/Website/Still39.jpg";
 
 export default function Descriptions() {
   return (
-    <div className="relative">
+    <div id="specifications" className="relative">
       <img src={still} alt="" className="w-full" />
 
       <div className="absolute top-1/2 right-40 -translate-y-1/2 text-white">

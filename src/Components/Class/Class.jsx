@@ -7,7 +7,7 @@ import Hybrid from "../../assets/images/Icons/Hybrid.png";
 import Fuel_Tank from "../../assets/images/Icons/Fuel_Tank.png";
 export default function Class() {
   return (
-    <div className="py-24 w-10/12 mx-auto">
+    <div id="about" className="py-24 w-10/12 mx-auto">
       <div className="flex flex-col lg:flex-row gap-16 text-light">
         <div>
           <img src={CAD} alt="" />
