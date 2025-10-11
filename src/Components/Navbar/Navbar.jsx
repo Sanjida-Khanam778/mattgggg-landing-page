@@ -21,7 +21,7 @@ export default function Navbar() {
           </div>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:block">
+          <div className="hidden lg:block">
             <div className="flex items-center space-x-2 px-6 py-1.5 rounded-full bg-[#141414]">
               {navItems.map((item) => (
                 <a
@@ -36,7 +36,7 @@ export default function Navbar() {
           </div>
 
           {/* Mobile menu button */}
-          <div className="md:hidden">
+          <div className="lg:hidden">
             <button
               onClick={() => setIsOpen(!isOpen)}
               className="bg-[#141414] p-2 rounded text-white hover:bg-[#252525] transition-colors duration-200"
@@ -49,7 +49,7 @@ export default function Navbar() {
 
       {/* Mobile Navigation */}
       {isOpen && (
-        <div className="md:hidden border-t border-[#141414]">
+        <div className="lg:hidden border-t border-[#141414]">
           <div className="px-2 pt-2 pb-3 space-y-1">
             {navItems.map((item) => (
               <a
