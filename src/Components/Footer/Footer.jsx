@@ -8,7 +8,7 @@ export default function Footer() {
       id="contact"
       className="text-light w-10/12 mx-auto text-sm md:text-base"
     >
-      <div className="py-28 space-y-6">
+      <div className="py-10 md:py-16 lg:py-28 space-y-6">
         <a
           href="https://www.youtube.com/@CopterPack"
           target="_blank"
@@ -57,7 +57,7 @@ export default function Footer() {
         </p>
         <p>
           CopterPack Solana wallet: <br />
-          4HbuiYDzRRJMFrX1ftqhxUNSs5uLk2B6z3zGjtmPjE7f
+         <span className="text-xs sm:text-sm"> 4HbuiYDzRRJMFrX1ftqhxUNSs5uLk2B6z3zGjtmPjE7f</span>
         </p>
         <p>
           Due to a very high volume of emails, we may not be able to respond to

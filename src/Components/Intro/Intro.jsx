@@ -4,15 +4,15 @@ import Gen3grey from "../../assets/images/Website/Gen3-grey.png";
 
 export default function Intro() {
   return (
-    <div className="bg-[#202020] pb-24 w-10/12 mx-auto">
-      <img src={CAD} className="mx-auto mt-24" alt="" />
-      <div className="py-10">
-        <img className="mx-auto h-12" src={Gen3grey} alt="" />
+    <div className="bg-[#202020] pb-10 md:pb-24 w-10/12 mx-auto">
+      <img src={CAD} className="mx-auto mt-10 lg:mt-24" alt="" />
+      <div className="py-4 md:py-10">
+        <img className="mx-auto h-6 md:h-12" src={Gen3grey} alt="" />
       </div>
 
       <div className="text-light mt-4">
         <p className="text-xl">Introduction</p>
-        <h1 className="font-semibold text-4xl mb-16 mt-4">
+        <h1 className="font-semibold text-2xl md:text-4xl mb-4 md:mb-16 mt-4">
           Introduction – Breaking Boundaries in Personal Aviation
         </h1>
         <p>

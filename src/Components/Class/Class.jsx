@@ -7,14 +7,14 @@ import Hybrid from "../../assets/images/Icons/Hybrid.png";
 import Fuel_Tank from "../../assets/images/Icons/Fuel_Tank.png";
 export default function Class() {
   return (
-    <div id="about" className="py-24 w-10/12 mx-auto">
-      <div className="flex flex-col lg:flex-row gap-16 text-light">
+    <div id="about" className="py-10 md:py-24 w-10/12 mx-auto">
+      <div className="flex flex-col lg:flex-row gap-8 md:gap-16 text-light">
         <div>
           <img src={CAD} alt="" />
-          <img src={Gen3grey} className="h-8 mx-auto mt-6" alt="" />
+          <img src={Gen3grey} className="h-6 md:h-8 mx-auto mt-6" alt="" />
         </div>
         <div>
-          <h1 className="font-semibold text-4xl mb-16 mt-4">
+          <h1 className="font-semibold text-2xl md:text-4xl mb-4 md:mb-16 md:mt-4">
             A Class of Its Own
           </h1>
           <p>
@@ -26,7 +26,7 @@ export default function Class() {
           </p>
         </div>
       </div>
-      <div className="mt-32 grid md:grid-cols-2 lg:grid-cols-4 gap-16 text-light justify-between text-xs lg:text-sm">
+      <div className="mt-10 md:mt-16 lg:mt-32 grid md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-16 text-light justify-between text-xs lg:text-sm">
         <div className="flex gap-4 items-center">
           <img className="h-9" src={joystick} alt="" />
           <p>

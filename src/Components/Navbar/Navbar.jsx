@@ -17,7 +17,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <img src={logo} className='h-12' alt="" />
+            <img src={logo} className='h-10 sm:h-12' alt="" />
           </div>
 
           {/* Desktop Navigation */}
