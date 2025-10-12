@@ -11,13 +11,13 @@ export default function Navbar() {
     { name: "CONTACT", href: "#contact" },
   ];
 
-  return (
-    <nav className="bg-[#202020] border-b border-[#141414]">
+  return ( 
+    <nav className="bg-[#202020] border-b border-[#141414] text-[#8F8F8F] font-bold">
       <div className="w-10/12 mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16">
+        <div className="flex items-center justify-between h-[70px]">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <img src={logo} className="h-10 sm:h-12" alt="" />
+            <img src={logo} className="h-10 sm:h-12 lg:h-16" alt="" />
           </div>
 
           {/* Desktop Navigation */}
@@ -53,7 +53,7 @@ export default function Navbar() {
                       }
                     }
                   }}
-                  className=" text-white px-6 py-2 text-sm hover:rounded-full hover:bg-[#252525] transition-colors duration-200"
+                  className="px-6 py-2 text-sm hover:rounded-full hover:bg-[#252525] transition-colors duration-200"
                 >
                   {item.name}
                 </a>

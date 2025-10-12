@@ -1,4 +1,3 @@
-import React from "react";
 import banner from "../../assets/images/Website/banner.jpg";
 import Gen3grey from "../../assets/images/Website/Gen3-grey.png";
 import LearnMore from "../../assets/images/Website/LearnMore.png";
@@ -16,9 +15,9 @@ export default function Banner() {
           src={Gen3grey}
           alt=""
         />
-        <a href="">
+        <a href="#learnMore">
           <img
-            className="ml-auto h-10 md:h-16 cursor-pointer"
+            className="ml-auto h-10 md:h-16 lg:h-20 cursor-pointer"
             src={LearnMore}
             alt=""
           />
