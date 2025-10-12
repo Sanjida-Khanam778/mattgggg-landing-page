@@ -7,14 +7,14 @@ import Hybrid from "../../assets/images/Icons/Hybrid.png";
 import Fuel_Tank from "../../assets/images/Icons/Fuel_Tank.png";
 export default function Class() {
   return (
-    <div id="about" className="py-10 md:py-24 w-10/12 mx-auto">
+    <div id="about" className="py-10 md:py-24 xl:py-40 w-10/12 xl:w-9/12 mx-auto">
       <div className="flex flex-col lg:flex-row gap-8 md:gap-16 text-light">
         <div>
           <img src={CAD} alt="" />
           <img src={Gen3grey} className="h-6 md:h-8 mx-auto mt-6" alt="" />
         </div>
         <div>
-          <h1 className="font-semibold text-2xl md:text-4xl mb-4 md:mb-16 md:mt-4">
+          <h1 className="font-semibold text-2xl md:text-4xl mb-4 md:mb-4 md:mt-4">
             A Class of Its Own
           </h1>
           <p className="text-sm md:text-base">
@@ -28,22 +28,22 @@ export default function Class() {
       </div>
       <div className="mt-10 md:mt-16 lg:mt-32 grid md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-16 text-light justify-between text-xs lg:text-sm">
         <div className="flex gap-4 items-center">
-          <img className="h-9" src={joystick} alt="" />
+          <img className="h-9 lg:h-12" src={joystick} alt="" />
           <p>
             Seamless integration of autopilot assisted controls for effortless
             flying.
           </p>
         </div>
         <div className="flex gap-4 items-center">
-          <img className="h-9" src={Honeycomb} alt="" />
+          <img className="h-9 lg:h-12" src={Honeycomb} alt="" />
           <p>Lightweight carbon fiber honeycomb airframe.</p>
         </div>
         <div className="flex gap-4 items-center">
-          <img className="h-9" src={Hybrid} alt="" />
+          <img className="h-16 lg:h-18" src={Hybrid} alt="" />
           <p>Hybrid Jet and electric propulsion.</p>
         </div>
         <div className="flex gap-4 items-center">
-          <img className="h-9" src={Fuel_Tank} alt="" />
+          <img className="h-9 lg:h-12" src={Fuel_Tank} alt="" />
           <p>Pressurized fuel tanks with air traps for reliable fuel flow.</p>
         </div>
       </div>
