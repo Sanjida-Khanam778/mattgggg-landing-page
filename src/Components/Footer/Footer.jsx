@@ -14,35 +14,35 @@ export default function Footer() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          <img className="h-8 mb-4" src={youtube} alt="" />
+          <img className="h-8" src={youtube} alt="" />
         </a>
         <a
           href="https://www.youtube.com/@CopterPack"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <p className="mb-6">www.youtube.com/@CopterPack</p>
+          <p className="mb-4">www.youtube.com/@CopterPack</p>
         </a>
         <a
           href="https://www.linkedin.com/company/copterpack"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <img className="h-7 mb-4" src={LinkedIn} alt="" />
+          <img className="h-7" src={LinkedIn} alt="" />
         </a>
         <a
           href="https://www.linkedin.com/company/copterpack"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <p className="mb-6">www.linkedin.com/company/copterpack</p>
+          <p className="mb-4">www.linkedin.com/company/copterpack</p>
         </a>
         <a
           href="https://www.x.com/CopterPack"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <img className="h-7 mb-4" src={X} alt="" />
+          <img className="h-7" src={X} alt="" />
         </a>
         <a
           href="https://www.x.com/CopterPack"
@@ -57,15 +57,15 @@ export default function Footer() {
         </p>
         <p>
           CopterPack Solana wallet: <br />
-         <span className="text-xs sm:text-sm"> 4HbuiYDzRRJMFrX1ftqhxUNSs5uLk2B6z3zGjtmPjE7f</span>
+         <span className="text-xs sm:text-sm lg:text-base"> 4HbuiYDzRRJMFrX1ftqhxUNSs5uLk2B6z3zGjtmPjE7f</span>
         </p>
-        <p>
+        <p className="pt-6">
           Due to a very high volume of emails, we may not be able to respond to
           every message.
         </p>
-        <img className="h-8" src={Email} alt="" />
+        <img className="h-8 lg:h-10 xl:h-12" src={Email} alt="" />
       </div>
-      <div className="py-3 text-center">© CopterPack 2025 </div>
+      <div className="py-5 text-center">© CopterPack 2025 </div>
     </div>
   );
 }
