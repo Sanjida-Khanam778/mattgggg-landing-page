@@ -4,7 +4,10 @@ import Gen3grey from "../../assets/images/Website/Gen3-grey.png";
 
 export default function Intro() {
   return (
-    <div id="learnMore" className="bg-[#202020] pb-10 md:pb-24 w-[66.3%] mx-auto">
+    <div
+      id="learnMore"
+      className="bg-[#202020] pb-10 md:pb-24 w-10/12 lg:w-[66.3%]  mx-auto"
+    >
       <img src={CAD} className="mx-auto mt-10 lg:mt-24 xl:h-40" alt="" />
       <div className="py-4 md:py-10">
         <img className="mx-auto h-6 md:h-12" src={Gen3grey} alt="" />
@@ -19,9 +22,9 @@ export default function Intro() {
           uses cutting-edge technology to redefine how you travel. We’re
           shattering boundaries with a bold vision to create the world’s safest,
           most exhilarating Jetpack while setting the benchmark for performance
-          standards. <br /> <br /> This isn’t just travel - it’s the ultimate freedom
-          of flight, engineered to transform how you explore the world with
-          jaw-dropping agility and exhilaration. Prepare to soar like never
+          standards. <br /> <br /> This isn’t just travel - it’s the ultimate
+          freedom of flight, engineered to transform how you explore the world
+          with jaw-dropping agility and exhilaration. Prepare to soar like never
           before with CopterPack, where revolutionary innovation meets pure
           adrenaline.
         </p>
